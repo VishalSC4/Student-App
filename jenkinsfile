@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         SERVER_IP    = '43.205.196.32'
-        SSH_CRED_ID  = 'node-app-key'
+        SSH_CRED_ID  = 'python-app-key'
         TOMCAT_PATH  = '/var/lib/tomcat10/webapps'
         TOMCAT_SVC   = 'tomcat10'
     }
